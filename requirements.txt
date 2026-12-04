@@ -68,7 +68,7 @@ accelerate>=0.25.0
 aiosqlite>=0.19.0
 
 # Git
-gitpython>=3.1.40
+gitpython>=3.2.1
 
 # Utils
 rich>=13.0.0
